@@ -61,7 +61,7 @@ generating electrical power.
 3. SPD NOT AVAIL (WHITE) - Indicates that the “SPD” key was
 pressed on Autopilot Mode Control panel.
 
-### Not included cause actual not possible:
+## Not included cause actual not possible:
 1. EMERG PWR LVR (RED) - Indicates when the Emergency
 Power Lever is out of the stowed (Normal) position prior to and
 during the engine start (ITT in the OFF and STRT modes ONLY).
